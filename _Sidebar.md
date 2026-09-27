@@ -14,8 +14,12 @@
 - [Smart Lists](Smart-Lists)
 - [Reading Lists](Reading-Lists)
 - [Home Dashboard & Recommendations](Home-Dashboard-and-Recommendations)
+- [Insights](Insights)
 - [Story Events & Relations](Story-Events-and-Relations)
 - [Trackers](Trackers)
+- [Scraping & Organizing](Scraping-and-Organizing)
+- [Comparing Duplicates](Comparing-Duplicates)
+- [Getting Comics Automatically](Getting-Comics-Automatically)
 
 **Customize**
 - [Metadata & Editing](Metadata-and-Editing)
