@@ -78,6 +78,10 @@ Seven tabs.
   - **Files** — **Missing Files** (relink, or remove confirmed-missing ones), **Empty Rows**, and
     **Recently Removed** (restore anything removed here within 30 days), plus how a scan treats
     missing and manually removed files.
+
+  The **Content Type** queue lists series whose type MangaBaka, AniList or MangaDex suggests. **Recently auto-classified** shows types applied on their own in the last 30 days, because the match was near-exact and the sources agreed; **Undo** puts the old type back.
+
+![Preferences, Library, Library Health with Recently auto-classified series](https://raw.githubusercontent.com/heisehis/PaperBunkr/master/docs/assets/library-health-content-type.png)
   The Library navigation item shows a dot while something needs review.
 - **Virtual Tags** — define named computed tags for [Smart Lists](Smart-Lists).
 
@@ -101,7 +105,7 @@ Seven tabs.
   for paged and continuous reading (*Default* keeps the classic behaviour; *L-shaped*, *Kindle-like*,
   *Edge*, *Right and left* and *Disabled* follow Mihon's layouts), an **invert** option for
   left-handed use, whether the **mouse** uses the zones, whether the **mouse side buttons** turn
-  pages, and whether a **game controller** drives the reader. Live previews show each layout.
+  pages, and whether a **game controller** drives the app. Live previews show each layout.
 - **Comfort** — the **reading stats chip** default, **eye-rest reminders** (interval 10-60
   minutes) and the **warm tint** (start and end time, strength).
 - **Profiles** — the **default profile** and the list of reader profiles (rename, delete,
@@ -113,7 +117,7 @@ Seven tabs.
 - **Auto-crop** — trim plain white or black scan borders from comic pages (off by default).
 - **Background & Margin** — canvas background (*Auto* app background, a fixed **color**, or a
   **Background texture**, including ComicRack CE's textures), optional **margin around the page**.
-- **Keyboard Shortcuts** — remap every reader command; **Import Layout… / Export
+- **Keyboard Shortcuts** — remap every key, mouse button, wheel direction and controller button; **Import Layout… / Export
   Layout…**. See [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 ## Advanced
